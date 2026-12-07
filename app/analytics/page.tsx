@@ -115,6 +115,8 @@ function StatusLegend() {
 // ---------------------------------------------------------------------------
 
 const monthKey = (iso: string) => iso.slice(0, 7);
+const instituteAxisLabels: Record<number, string> = { 1: "2027", 2: "2028", 3: "2029", 4: "2030" };
+const instituteAxisLabel = (value: number) => instituteAxisLabels[value] ?? String(value);
 const monthLabel = (key: string) => {
   const [y, m] = key.split("-").map(Number);
   return new Date(y, m - 1, 1).toLocaleDateString("en-GB", { month: "short", year: "2-digit" });
@@ -215,7 +217,7 @@ export default function AnalyticsPage() {
                     <ResponsiveContainer width="100%" height="100%">
                       <BarChart data={stats.institutes} layout="vertical" margin={{ left: 8, right: 16, top: 4, bottom: 4 }} barCategoryGap={6}>
                         <CartesianGrid horizontal={false} stroke={theme.grid} />
-                        <XAxis type="number" allowDecimals={false} {...axisProps} />
+                        <XAxis type="number" allowDecimals={false} tickFormatter={instituteAxisLabel} {...axisProps} />
                         <YAxis type="category" dataKey="institute" width={110} {...axisProps} axisLine={false} />
                         <Tooltip content={<ChartTooltip />} cursor={{ fill: theme.grid, opacity: 0.5 }} />
                         {STATUSES.map((s, i) => (

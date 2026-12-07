@@ -3,11 +3,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { BarChart3, ClipboardList, Menu, X } from "lucide-react";
+import { BarChart3, ClipboardList, Menu, X, CalendarDays } from "lucide-react";
 
 const NAV = [
   { href: "/", label: "Dashboard", icon: ClipboardList },
   { href: "/analytics", label: "Analytics", icon: BarChart3 },
+  { href: "/2026-registrations", label: "2026 Registrations", icon: CalendarDays },
 ];
 
 function NavLinks({ onNavigate }: { onNavigate?: () => void }) {

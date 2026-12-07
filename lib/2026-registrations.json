@@ -1,0 +1,515 @@
+[
+  {
+    "no": 1,
+    "institute": "BH Gampola",
+    "closingDate": "17.11.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 4000,
+    "otherCharges": 210,
+    "remarks": null
+  },
+  {
+    "no": 2,
+    "institute": "CNTH Ragama",
+    "closingDate": "13.11.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 7000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 3,
+    "institute": "MSD",
+    "closingDate": "13.11.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 5000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 4,
+    "institute": "NH Galle",
+    "closingDate": "10.11.2025",
+    "methodOfPayment": "Bank",
+    "payment": 3500,
+    "otherCharges": 140,
+    "remarks": null
+  },
+  {
+    "no": 5,
+    "institute": "Sirimavo Bandaranayeka - Peradeniya",
+    "closingDate": "26.11.2025",
+    "methodOfPayment": "Bank",
+    "payment": 20000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 7,
+    "institute": "GH Peradeniya",
+    "closingDate": "27.11.2025",
+    "methodOfPayment": "Bank",
+    "payment": 5000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 8,
+    "institute": "NIMH Mulleriyawa",
+    "closingDate": "28.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 9,
+    "institute": "TH Ratnapura",
+    "closingDate": "20.11.2025",
+    "methodOfPayment": "Bank",
+    "payment": 16000,
+    "otherCharges": null,
+    "remarks": "Couriered via pronto Flash - 18.11.2025"
+  },
+  {
+    "no": 10,
+    "institute": "BH Akkaraipattu",
+    "closingDate": "29.12.2026",
+    "methodOfPayment": "Money order",
+    "payment": 2000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 11,
+    "institute": "DGH Kegalle",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": 15000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 12,
+    "institute": "DGH Trinco",
+    "closingDate": "18.11.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 2000,
+    "otherCharges": 2400,
+    "remarks": null
+  },
+  {
+    "no": 13,
+    "institute": "NH Kandy",
+    "closingDate": "19.11.2025",
+    "methodOfPayment": "Bank",
+    "payment": 8000,
+    "otherCharges": null,
+    "remarks": "Couriered via pronto Flash - 18.11.2025"
+  },
+  {
+    "no": 14,
+    "institute": "TH Kurunegala",
+    "closingDate": "25.11.2025",
+    "methodOfPayment": "Bank",
+    "payment": 30000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 15,
+    "institute": "TH Anuradhapura",
+    "closingDate": "30.11.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 13000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 16,
+    "institute": "DGH Polonnaruwa",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": 3000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 17,
+    "institute": "NHSL",
+    "closingDate": "30.11.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 2000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 18,
+    "institute": "German Lanka Hospital for Women",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 2000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 20,
+    "institute": "NNSH Polonnaruwa",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": 1500,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 21,
+    "institute": "DGH Hambantota",
+    "closingDate": "10.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": 10000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 22,
+    "institute": "DGH Moneragala",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 23,
+    "institute": "IDH",
+    "closingDate": "12.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 11000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 24,
+    "institute": "AMH",
+    "closingDate": "16.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 25,
+    "institute": "DGH Matale",
+    "closingDate": "20.12.2025",
+    "methodOfPayment": "Cheque",
+    "payment": 6000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 26,
+    "institute": "CSTH",
+    "closingDate": "09.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": 4000,
+    "otherCharges": null,
+    "remarks": "Email bhkantacc@gmail.com"
+  },
+  {
+    "no": 27,
+    "institute": "Apeksha Hospital Maharagama",
+    "closingDate": "10.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 500,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 28,
+    "institute": "De Soysa Hospital",
+    "closingDate": "25.11.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 4000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 29,
+    "institute": "BH Kalmunai",
+    "closingDate": "27.11.2025",
+    "methodOfPayment": "Website",
+    "payment": 2000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 30,
+    "institute": "DGH Matara",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Money order",
+    "payment": 4000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 31,
+    "institute": "CEBH Mulleriyawa",
+    "closingDate": "12.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 7000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 32,
+    "institute": "DGH Moneragala",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 1000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 33,
+    "institute": "National zoological gardens",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 34,
+    "institute": "GH Ampara",
+    "closingDate": "31.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 35,
+    "institute": "Department of Animal Production Peradeniya",
+    "closingDate": "31.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 36,
+    "institute": "LHD",
+    "closingDate": "19.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 37,
+    "institute": "TH Badulla",
+    "closingDate": "15.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": 5000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 38,
+    "institute": "DGH Nuwaraeliya",
+    "closingDate": "31.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 39,
+    "institute": "DGH Nawalapitiya",
+    "closingDate": "29.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 3000,
+    "otherCharges": 2400,
+    "remarks": null
+  },
+  {
+    "no": 40,
+    "institute": "National Eye Hospital",
+    "closingDate": "20.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 6000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 41,
+    "institute": "DGH Embilipitiya",
+    "closingDate": "15.01.2026",
+    "methodOfPayment": "Bank",
+    "payment": 2500,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 42,
+    "institute": "RDHS Kalutara",
+    "closingDate": "29.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 43,
+    "institute": "Kings Hospital",
+    "closingDate": "20.12.2025",
+    "methodOfPayment": null,
+    "payment": 1500,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 44,
+    "institute": "TH Kalutara",
+    "closingDate": "31.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 45,
+    "institute": "RDHS Gampaha",
+    "closingDate": "22.12.2025",
+    "methodOfPayment": "shroff",
+    "payment": 2000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 46,
+    "institute": "Nawaloka Hospitals PLC",
+    "closingDate": "31.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 5000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 47,
+    "institute": "Red Cross",
+    "closingDate": "30.12.2025",
+    "methodOfPayment": "Website",
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 48,
+    "institute": "TH Kuliyapitiya",
+    "closingDate": "16.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": 3000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 49,
+    "institute": "Castle street",
+    "closingDate": "19.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 5000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 50,
+    "institute": "FPA Sri Lanka",
+    "closingDate": null,
+    "methodOfPayment": null,
+    "payment": null,
+    "otherCharges": null,
+    "remarks": "No payment needed/No Closing Date"
+  },
+  {
+    "no": 51,
+    "institute": "TH Jaffna",
+    "closingDate": "16.12.2025",
+    "methodOfPayment": "Bank",
+    "payment": 4000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 52,
+    "institute": "LRH",
+    "closingDate": "23.12.2025",
+    "methodOfPayment": "Shroff",
+    "payment": 3000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 53,
+    "institute": "Suwasevana Hospital Kandy",
+    "closingDate": "20.02.1016",
+    "methodOfPayment": "Bank",
+    "payment": 6000,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": null,
+    "institute": "SPC CPU",
+    "closingDate": null,
+    "methodOfPayment": null,
+    "payment": null,
+    "otherCharges": null,
+    "remarks": "No related catergory"
+  },
+  {
+    "no": 1,
+    "institute": "SJGH",
+    "closingDate": null,
+    "methodOfPayment": null,
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 2,
+    "institute": "MOD",
+    "closingDate": "Will not publish SR. Quoting through Promise.lk",
+    "methodOfPayment": null,
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 3,
+    "institute": "Ninewells",
+    "closingDate": null,
+    "methodOfPayment": null,
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 4,
+    "institute": "Joseph Fraser Ninewells",
+    "closingDate": null,
+    "methodOfPayment": null,
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  },
+  {
+    "no": 5,
+    "institute": "Wijaya K. Memorial",
+    "closingDate": null,
+    "methodOfPayment": null,
+    "payment": null,
+    "otherCharges": null,
+    "remarks": null
+  }
+]
